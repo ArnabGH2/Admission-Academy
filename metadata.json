@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Admissions",
+  "description": "College admission consultancy and student career management platform for exploring colleges, comparing courses and fees, submitting applications, and managing admissions via an admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
